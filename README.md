@@ -1,4 +1,33 @@
-<img align="right" src="https://komarev.com/ghpvc/?username=TU_USUARIO&label=Profile%20views&color=0e75b6&style=flat" alt="TU_USUARIO"> <h1 align="center">Hola, soy Sebastian Castro</h1> <p align="center"><b>Cloud & Systems Technician | Especializándome en IA y Big Data | AWS Certified</b><br/>📍 Valencia, España</p>
+<h1 align="center">Hola 👋, soy Sebastian Castro</h1>
 
-<b>¡Bienvenido!</b><br/> Algunas cosas sobre mí:<br/> :one: Graduado en <b>ASIR</b> (Administración de Sistemas Informáticos en Red) por el CIPFP Ausiàs March, con base sólida en sistemas, redes, seguridad y entornos Linux/Windows.<br/> :two: Certificado en <b>AWS Cloud Practitioner</b> y <b>AWS AI Practitioner</b>.<br/> :three: Actualmente cursando la <b>Especialización en Inteligencia Artificial y Big Data</b> en el IES Abastos (2026–2027).<br/> :four: Mi foco: la convergencia entre infraestructura, datos y automatización, diseñando arquitecturas cloud escalables, eficientes en costes y listas para pipelines de datos e IA.<br/> :five: Experiencia en prácticas (FCT) como Administrador de Sistemas en Valenciana de Copias: soporte técnico, gestión de parque de impresión, incidencias de conectividad y apoyo en la infraestructura IT.<br/> :six: Busco roles como <b>Cloud Engineer Junior, Data Engineer, DevOps Engineer o System Administrator</b>.<br/> :seven: Cómo contactarme: <a href="https://www.linkedin.com/in/sebastian-castro-lamilla/">LinkedIn</a> · <a href="mailto:">sebastianlamilla2006@gmail.com</a><br/> :eight: Idiomas: Español (nativo) · Inglés (nivel profesional básico)<br/> :nine: Dato curioso: creé y gestioné una comunidad digital de más de 100.000 seguidores, lo que me dio habilidades de comunicación, empatía y resiliencia. ----------------------------------------------------- <a href="https://github.com/TU_USUARIO?tab=repositories"><img src="https://github-profile-trophy.vercel.app/?username=TU_USUARIO&column=8&margin-w=15&margin-h=15" alt="TU_USUARIO"></a>
-<b>Lenguajes y herramientas:</b><br/> <a href="https://aws.amazon.com/" target="_blank"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/amazonwebservices/amazonwebservices-plain-wordmark.svg" alt="aws" width="40" height="40"/> </a> <a href="https://www.python.org/" target="_blank"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> <a href="https://www.docker.com/" target="_blank"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original.svg" alt="docker" width="40" height="40"/> </a> <a href="https://www.linux.org/" target="_blank"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="linux" width="40" height="40"/> </a> <a href="https://git-scm.com/" target="_blank"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> <br> <b>Áreas de interés:</b> Cloud · Big Data · IA · DevOps · Automatización
+<p align="center"><b>Cloud & Systems Technician | Especializándome en IA y Big Data | AWS Certified</b><br/>📍 Valencia, España</p>
+
+<p align="center"><img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/aqua.png" alt="separador" width="100%"/></p>
+
+<b>¡Bienvenido!</b><br/>
+Algunas cosas sobre mí:<br/><br/>
+:one: Graduado en <b>ASIR</b> (Administración de Sistemas Informáticos en Red) por el CIPFP Ausiàs March, con base sólida en sistemas, redes, seguridad y entornos Linux/Windows.<br/>
+:two: Certificado en <b>AWS Cloud Practitioner</b> y <b>AWS AI Practitioner</b>.<br/>
+:three: Actualmente cursando la <b>Especialización en Inteligencia Artificial y Big Data</b> en el IES Abastos (2026–2027).<br/>
+:four: Mi foco: la convergencia entre infraestructura, datos y automatización, diseñando arquitecturas cloud escalables, eficientes en costes y listas para pipelines de datos e IA.<br/>
+:five: Experiencia en prácticas (FCT) como Administrador de Sistemas en Valenciana de Copias: soporte técnico, gestión de parque de impresión, incidencias de conectividad y apoyo en la infraestructura IT.<br/>
+:six: Busco roles como <b>Cloud Engineer Junior, Data Engineer, DevOps Engineer o System Administrator</b>.<br/>
+:seven: Cómo contactarme: <a href="https://www.linkedin.com/in/sebastian-castro-lamilla/">LinkedIn</a> · <a href="mailto:sebastianlamilla2006@gmail.com">sebastianlamilla2006@gmail.com</a><br/>
+:eight: Idiomas: Español (nativo) · Inglés (nivel profesional básico)<br/>
+:nine: Dato curioso: creé y gestioné una comunidad digital de más de 100.000 seguidores, lo que me dio habilidades de comunicación, empatía y resiliencia.
+
+<p align="center"><img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/aqua.png" alt="separador" width="100%"/></p>
+
+<b>Lenguajes y herramientas:</b><br/>
+<a href="https://aws.amazon.com/" target="_blank"><img src="https://www.vectorlogo.zone/logos/amazon_aws/amazon_aws-icon.svg" alt="aws" width="40" height="40"/></a>
+<a href="https://www.python.org/" target="_blank"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/></a>
+<a href="https://www.docker.com/" target="_blank"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original.svg" alt="docker" width="40" height="40"/></a>
+<a href="https://www.linux.org/" target="_blank"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="linux" width="40" height="40"/></a>
+<a href="https://git-scm.com/" target="_blank"><img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/></a>
+
+<br/>
+<b>Áreas de interés:</b> Cloud · Big Data · IA · DevOps · Automatización
+
+<p align="center"><img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/aqua.png" alt="separador" width="100%"/></p>
+
+<p align="center"><i>Última edición: diciembre de 2026</i></p>
